@@ -47,13 +47,6 @@ export default function TabLayout() {
           ),
         }}
       />
-      <Tabs.Screen
-        name="tests"
-        options={{
-          title: 'Testes',
-          tabBarIcon: ({ color }) => <TabBarIcon name="bug" color={color} />,
-        }}
-      />
     </Tabs>
   );
 }

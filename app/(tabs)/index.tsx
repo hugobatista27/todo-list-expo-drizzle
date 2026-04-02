@@ -185,6 +185,7 @@ const styles = StyleSheet.create({
   taskDescription: {
     flex: 1,
     fontSize: 16,
+    color: '#000'
   },
   taskDone: {
     textDecorationLine: 'line-through',

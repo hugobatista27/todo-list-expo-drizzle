@@ -24,8 +24,8 @@ Aplicativo de lista de tarefas desenvolvido com **React Native**, **Expo**, **SQ
 ### 1. Clone o repositório
 
 ```bash
-git clone <url-do-repositorio>
-cd todo-list
+git clone https://github.com/hugobatista27/todo-list-expo-drizzle.git
+cd todo-list-expo-drizzle
 ```
 
 ### 2. Instale as dependências
